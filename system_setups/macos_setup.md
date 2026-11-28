@@ -4,6 +4,7 @@
 
 ```
 System Settings
+  -> General -> Sharing -> Local hostname (<hostname>)
   -> Touch ID & Password -> setup touch id 
   -> Keyboard -> keyboard shortcuts
     -> Mission Control
@@ -118,7 +119,7 @@ System Settings -> Desktop & Dock -> Default web browser (Firefox)
 Launch hammerspoon.app.
 
 ```
-System Settings -> Privacy & Security -> Accessibility -> hammerspoon (on)
+System Settings -> Privacy & Security -> Accessibility (or Device Control and Data Access) -> hammerspoon (on)
 System Settings -> General -> Login Items & Extensions -> add hammerspoon
 ```
 
@@ -144,6 +145,13 @@ vault = "Work"
 * enable sync
 * enable firefox containers sync
 * vertical tabs
+
+```
+settings
+  -> Appearance -> Window Density -> Compact
+  -> Accessibility -> Customize keyboard shortcuts -> Sidebar -> Toggle Sidebar (cmd-shift-T)
+```
+
 
 #### Alfred
 
@@ -172,7 +180,7 @@ alfred preferences -> appearance -> options (bottom right)
 ### Setup dotfiles
 
 ```sh
-yadm clone https://github.com/gnodar01/dotfiles.git
+yadm clone git@github.com:gnodar01/dotfiles.git
 ```
 
 #### Pixi
@@ -201,13 +209,13 @@ nv <some_file>
 #### Rust
 
 ```sh
-rustup toolchain install stable
+rustup install stable
 ```
 
 #### atuin
 
 ```sh
-atui iport auto
+atui import auto
 atuin setup --sync cloud
 # key is in 1password, or run atuin key on a machine that syncs already
 
