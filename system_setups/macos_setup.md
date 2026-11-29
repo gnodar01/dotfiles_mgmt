@@ -26,6 +26,9 @@ System Settings
     -> Zoom
       -> Use keyboard shortcuts to zoom (on)
       -> Use scroll gestures with modifier keys to zoom
+      -> Advanced...
+        -> Controls -> Use keyboard shortcuts to adjust zoom window (on)
+        -> Move cursor to next monitor (on, cmd-opt-')
     -> Display
       -> Increase contrast (optional)
       -> Differentiate without color
