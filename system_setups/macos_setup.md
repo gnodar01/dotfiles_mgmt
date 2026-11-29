@@ -52,6 +52,10 @@ System Settings
     -> Self Service+ (off)
     -> SentinalAgent (off)
     -> Menu Bar Controls -> Add Controls...
+  -> Spotlight
+    -> Show Related Content (off)
+    -> Help Apple Improve Search (off)
+    -> Results from Clipboard (on or off)
 ```
 
 ```
