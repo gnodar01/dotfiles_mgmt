@@ -95,6 +95,15 @@ Finder -> View
 ```sh
 mkdir ~/Applications
 mkdir ~/Developer
+mkdir ~/Pictures/Screenshots
+```
+
+* Drag-and-drop `~/Pictures/Screenshots/` to Dock
+* Right click the folder
+* Sort by -> Date Created
+
+```
+cmd-shift-5 -> Options -> Save To -> Other Location (~/Pictures/Screenshots/)
 ```
 
 ### Homebrew
