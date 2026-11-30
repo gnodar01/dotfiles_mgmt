@@ -6,6 +6,7 @@
 System Settings
   -> General -> Sharing -> Local hostname (<hostname>)
   -> Touch ID & Password -> setup touch id 
+  -> Keyboard -> Text Input -> Input Sources -> Edit...
   -> Keyboard -> keyboard shortcuts
     -> Mission Control
       -> Mission Control (ctrl-up)
@@ -20,6 +21,9 @@ System Settings
     -> modifier keys
       -> caps lock to escape
       -> Globe key (ctrl or globe)
+    -> Input Sources
+      -> Select next source in Input menu (cmd-opt-space)
+    -> + (Georgian)
   -> Appearance -> Dark 
   -> Accessibility
     -> Motion -> Reduce motion
