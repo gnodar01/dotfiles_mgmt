@@ -21,6 +21,7 @@ System Settings
     -> modifier keys
       -> caps lock to escape
       -> Globe key (ctrl or globe)
+    -> Spotlight -> Show Finder search window (off or remap)
     -> Input Sources
       -> Select next source in Input menu (cmd-opt-space)
     -> + (Georgian)
