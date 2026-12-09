@@ -25,7 +25,9 @@ System Settings
     -> Input Sources
       -> Select next source in Input menu (cmd-opt-space)
     -> + (Georgian)
-  -> Appearance -> Dark 
+  -> Appearance
+    -> Dark 
+    -> Windows -> Tint window background with wallpaper color (on or off)
   -> Accessibility
     -> Motion -> Reduce motion
     -> Zoom
